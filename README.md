@@ -92,31 +92,14 @@ git clone https://github.com/SafaMansoor/sentiment-predictor.git
 cd sentiment-predictor
 ```
 
-### 3. Create a Virtual Environment
 
-```bash
-python -m venv venv
-```
-
-Activate the environment:
-
-**Windows:**
-```bash
-venv\Scripts\activate
-```
-
-**Linux / macOS:**
-```bash
-source venv/bin/activate
-```
-
-### 4. Install Dependencies
+### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 5. Run the Application
+### 4. Run the Application
 
 Start the FastAPI server using Uvicorn:
 
