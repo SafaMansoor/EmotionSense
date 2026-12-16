@@ -3,3 +3,4 @@ keras==3.16.0
 numpy==2.5.2
 pydantic==2.13.4
 tensorflow==2.22.0
+uvicorn[standard]
